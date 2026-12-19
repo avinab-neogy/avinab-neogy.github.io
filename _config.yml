@@ -25,9 +25,15 @@ nav:
    link: "/work"
  - name: "Writing"
    link: "/writing"
- - name: "Interests"
-   link: "/interests"
+ - name: "GitHub"
+   link: "https://github.com/avinab-neogy"
  - name: "Contact"
    link: "/contact"
 
 theme: jekyll-theme-minimal
+
+exclude:
+  - vendor/
+  - .bundle/
+  - Gemfile
+  - Gemfile.lock
